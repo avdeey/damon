@@ -1,0 +1,28 @@
+{
+  "pid": 2022,
+  "memory_bytes": 50331648,
+  "page_stride_bytes": 4096,
+  "regions": {
+    "hot": {
+      "start": 3024785424,
+      "end": 3041562640,
+      "period_s": 0.05
+    },
+    "warm": {
+      "start": 3041562640,
+      "end": 3058339856,
+      "period_s": 0.5
+    },
+    "cold": {
+      "start": 3058339856,
+      "end": 3075117072,
+      "period_s": 2.0
+    }
+  },
+  "duration_requested_s": 30.0,
+  "pattern": {
+    "hot": "scan every 0.05 seconds",
+    "warm": "scan every 0.5 seconds",
+    "cold": "scan every 2 seconds"
+  }
+}

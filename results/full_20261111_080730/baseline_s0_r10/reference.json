@@ -1,0 +1,9 @@
+{
+  "memory_bytes": 50331648,
+  "page_stride": 4096,
+  "regions": [
+    {"name": "hot", "class": "hot", "period_s": 0.05},
+    {"name": "warm", "class": "warm", "period_s": 0.5},
+    {"name": "cold", "class": "cold", "period_s": 2.0}
+  ]
+}

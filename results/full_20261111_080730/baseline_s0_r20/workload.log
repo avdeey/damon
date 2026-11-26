@@ -1,0 +1,10 @@
+READY pid=1457
+{
+  "pid": 1457,
+  "elapsed_s": 30.0053,
+  "scans": {
+    "hot": 600,
+    "warm": 60,
+    "cold": 15
+  }
+}
