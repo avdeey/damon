@@ -1,0 +1,15 @@
+{
+  "phase": "accuracy",
+  "pattern": "periodic",
+  "sample": 5000,
+  "aggr": 500000,
+  "mib": 16,
+  "mode": "trace",
+  "repeat": 2,
+  "swap": false,
+  "min_regions": 10,
+  "max_regions": 100,
+  "seed": 1254653888,
+  "duration": 30.0,
+  "passes": 128
+}

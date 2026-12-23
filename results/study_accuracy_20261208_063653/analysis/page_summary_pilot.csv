@@ -1,0 +1,2 @@
+sample,aggr,pattern,mib,N,reference_mean,damon_mean,MAE_pp,bias_pp,median_absolute_error_pp
+20000,100000,periodic,16,3,0.07772596047079725,0.09170996702692177,1.3984006556124537,1.3984006556124537,1.1637919227771112

@@ -1,0 +1,10 @@
+sample,aggr,pattern,mib,swap,epoch,true,hot,warm,cold,no_data
+5000,100000,dynamic,16,False,0,hot,0,0,20,0
+5000,100000,dynamic,16,False,0,warm,0,20,0,0
+5000,100000,dynamic,16,False,0,cold,20,0,0,0
+5000,100000,dynamic,16,False,1,hot,0,0,20,0
+5000,100000,dynamic,16,False,1,warm,0,21,0,0
+5000,100000,dynamic,16,False,1,cold,19,0,0,0
+5000,100000,periodic,16,True,0,hot,0,0,20,0
+5000,100000,periodic,16,True,0,warm,0,20,0,0
+5000,100000,periodic,16,True,0,cold,20,0,0,0

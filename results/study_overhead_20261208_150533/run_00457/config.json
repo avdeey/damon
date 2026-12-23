@@ -1,0 +1,15 @@
+{
+  "phase": "overhead",
+  "pattern": "periodic",
+  "sample": 0,
+  "aggr": 0,
+  "mib": 16,
+  "mode": "baseline",
+  "repeat": 18,
+  "swap": false,
+  "min_regions": 10,
+  "max_regions": 100,
+  "seed": 197529702,
+  "duration": 30,
+  "passes": 128
+}

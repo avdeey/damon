@@ -1,1 +1,1 @@
-/root/damon/results/full_20261111_080730
+results/full_20261111_080730

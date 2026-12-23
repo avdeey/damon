@@ -1,0 +1,20 @@
+{
+  "start_ns": 12029138896709,
+  "end_ns": 12059139300319,
+  "switch_ns": null,
+  "page_journal": true,
+  "wall_s": 30.00040361,
+  "user_s": 5.257773,
+  "system_s": 1.632389,
+  "max_rss_kib": 23680,
+  "voluntary_cs": 14661,
+  "involuntary_cs": 1066,
+  "minor_faults": 93,
+  "major_faults": 0,
+  "scans": {
+    "A": 600,
+    "B": 60,
+    "C": 15
+  },
+  "bytes_processed": null
+}

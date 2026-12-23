@@ -1,0 +1,15 @@
+{
+  "kdamond": {
+    "system_s": 0.46,
+    "voluntary_ctxt_switches": 572,
+    "user_s": 0.0,
+    "nonvoluntary_ctxt_switches": 133
+  },
+  "trace_reader": {
+    "system_s": 0.5,
+    "voluntary_ctxt_switches": 287,
+    "user_s": 0.0,
+    "nonvoluntary_ctxt_switches": 202
+  },
+  "kdamond_pid": 3865
+}

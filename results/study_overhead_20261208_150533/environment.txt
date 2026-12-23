@@ -1,0 +1,80 @@
+Linux debian 6.6.0 #1 SMP PREEMPT_DYNAMIC Fri Oct 23 08:29:20 EDT 2026 i686 GNU/Linux
+processor	: 0
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 7
+model name	: Pentium III (Katmai)
+stepping	: 3
+microcode	: 0x1
+cpu MHz		: 3302.578
+cache size	: 16384 KB
+physical id	: 0
+siblings	: 1
+core id		: 0
+cpu cores	: 1
+apicid		: 0
+initial apicid	: 0
+fdiv_bug	: no
+f00f_bug	: no
+coma_bug	: no
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 3
+wp		: yes
+flags		: fpu de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pse36 mmx fxsr sse cpuid hypervisor
+bugs		: cpu_meltdown spectre_v1 spectre_v2 spec_store_bypass l1tf mds swapgs itlb_multihit mmio_unknown
+bogomips	: 6605.15
+clflush size	: 32
+cache_alignment	: 32
+address sizes	: 36 bits physical, 32 bits virtual
+power management:
+
+MemTotal:        2055200 kB
+MemFree:          467516 kB
+MemAvailable:    1955464 kB
+Buffers:           16996 kB
+Cached:          1527376 kB
+SwapCached:            0 kB
+Active:            51624 kB
+Inactive:        1514972 kB
+Active(anon):        280 kB
+Inactive(anon):    22336 kB
+Active(file):      51344 kB
+Inactive(file):  1492636 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+HighTotal:       1195912 kB
+HighFree:           4220 kB
+LowTotal:         859288 kB
+LowFree:          463296 kB
+SwapTotal:        998396 kB
+SwapFree:         998396 kB
+Dirty:               284 kB
+Writeback:             0 kB
+AnonPages:         22224 kB
+Mapped:            26936 kB
+Shmem:               392 kB
+KReclaimable:       8792 kB
+Slab:              15512 kB
+SReclaimable:       8792 kB
+SUnreclaim:         6720 kB
+KernelStack:         528 kB
+PageTables:          632 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     2025996 kB
+Committed_AS:      97580 kB
+VmallocTotal:     122880 kB
+VmallocUsed:         524 kB
+VmallocChunk:          0 kB
+Percpu:              136 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       4096 kB
+Hugetlb:               0 kB
+DirectMap4k:       16376 kB
+DirectMap4M:      884736 kB

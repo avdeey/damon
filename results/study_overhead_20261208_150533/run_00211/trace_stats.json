@@ -1,0 +1,3 @@
+{
+  "per_cpu/cpu0/stats": "entries: 0\noverrun: 0\ncommit overrun: 0\nbytes: 0\noldest event ts: 16513.491337\nnow ts: 16513.902521\ndropped events: 0\nread events: 5261\n"
+}

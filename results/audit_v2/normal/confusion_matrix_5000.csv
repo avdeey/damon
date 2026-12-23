@@ -1,0 +1,4 @@
+true/predicted,hot,warm,cold,no_data
+hot,20,0,0,0
+warm,0,20,0,0
+cold,0,0,20,0
